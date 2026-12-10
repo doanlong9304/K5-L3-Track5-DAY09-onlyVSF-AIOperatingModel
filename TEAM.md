@@ -12,6 +12,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 |---:|---|---|---|---|
 | 1 | doanlong9304 | Đoàn Gia Long | 2A202603443 | Mạch 1 (chu trình 1–3): `ngay-09/ba-tuyen.csv`, `cam-su-dung.md`, `hoi-dong.md`; mạch 4 (Lab 9 phần B kiểm toán): `ket-qua/kt1–kt4`, `ngay-09/lab-9-kiem-toan/tra-loi.md` |
 | 2 | CapybaraSlayer96 | Đoàn Xuân Duy Bảo | 2A202603858 | Mạch 2 (Lab 9 phần A): `ngay-09/tiep-nhan.csv`, `danh-gia-tac-dong.md`, `lab-9.md`, `ket-qua/so-dang-ky-lab.md` |
+| 3 | iat-123 | Trần Văn Tài | 2A202603506 | Capstone: `so-dang-ky-ai.csv` (7 hệ thống), `chinh-sach-ai.md`, mục "Bộ máy quản trị AI" trong `charter-v0.md`, `danh-gia-tac-dong.md` (A05) |
 
 ## Vai trong ba chu trình và Lab 9
 
@@ -28,10 +29,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @iat-123
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Làm phần capstone. Điền sổ đăng ký AI cho 7 hệ thống (`so-dang-ky-ai.csv`: cấp nội bộ, quy tắc khớp, người phê duyệt, trạng thái, lịch thẩm định), viết chính sách AI 9 mục (`chinh-sach-ai.md`), điền mục "Bộ máy quản trị AI" trong `charter-v0.md` và làm đánh giá tác động cho A05 (`danh-gia-tac-dong.md`, đề xuất KHONG_CHAP_NHAN, chờ KD kiểm định).
+- Điều học được: DPIA cho biết dữ liệu có được xử lý đúng luật không, nhưng không cho biết nếu hệ thống quyết sai thì ai mất gì; phần đó phải làm mới ở đánh giá tác động (DPIA Ngày 6 chỉ viết cho FaceCheck và SafeScore, không viết cho A05). Một hệ thống mức VN "thấp" vẫn có thể lên CAP_3 qua bậc EU hoặc R3b, vì CaseCo chọn phân cấp chặt hơn luật.
 
 ### @doanlong9304
 
