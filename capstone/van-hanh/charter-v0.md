@@ -1,4 +1,4 @@
-# Charter quản trị dữ liệu CaseCo · v0 · Nhóm …
+# Charter quản trị dữ liệu CaseCo · v0 · Nhóm onlyVSF
 
 > Charter này lớn dần qua 13 ngày. Chép các mục đã điền ở Ngày 2–8 từ fork Ngày 8. Ngày 9 điền mục "Bộ máy quản trị AI". Các mục khác để nguyên dòng "Điền ở Ngày …".
 
@@ -93,13 +93,9 @@
 
 ## Bộ máy quản trị AI
 
-Điền ở Ngày 9.
-
-> Thay dòng "Điền ở Ngày 9." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Ủy ban Quản trị AI: ai chủ trì, thành viên, nhịp họp, và cách nối với Hội đồng quản trị dữ liệu (Ngày 2): <...>
-> - Ba tuyến cho AI: ai ở tuyến 1, 2, 3, và người kiểm định báo cáo cho ai: <link ngay-09/ba-tuyen.csv>
-> - Chính sách AI (bản phác thảo) và ba sử dụng bị cấm quan trọng nhất: <link capstone/khung-ai/chinh-sach-ai.md>
-> - Sổ đăng ký AI: số hệ thống theo từng cấp nội bộ, ai giữ sổ, nhịp cập nhật: <link capstone/khung-ai/so-dang-ky-ai.csv>
-> - Quy trình tiếp nhận: cấp nào ai phê duyệt, cần bằng chứng gì: <...>
-> - Hệ thống sẽ làm đánh giá tác động trước Checkpoint 2, và phần nào dùng lại từ DPIA Ngày 6: <link capstone/khung-ai/danh-gia-tac-dong.md>
+- Ủy ban Quản trị AI: Giám đốc Rủi ro (CRO) chủ trì; thành viên gồm CRO, Trưởng phòng Rủi ro AI, DPO, Pháp chế, đại diện kinh doanh và Giám đốc Công nghệ. Chủ hệ thống đang được xét có xung đột lợi ích: được dự họp để trình bày nhưng không là thành viên và không biểu quyết. Họp hàng tháng, họp khẩn khi có hồ sơ cấp 3. Nối với Hội đồng quản trị dữ liệu (Ngày 2): Ủy ban báo cáo hàng quý cho Hội đồng dữ liệu, DPO ngồi ở cả hai.
+- Ba tuyến cho AI (xem `ngay-09/ba-tuyen.csv`): tuyến 1 là Nhóm Khoa học dữ liệu (báo cáo CTO) và Giám đốc Vận hành tài xế (báo cáo COO); tuyến 2 là Nhóm Kiểm định mô hình và Phòng Rủi ro AI (cùng báo cáo CRO), DPO (báo cáo Giám đốc Pháp chế); tuyến 3 là Kiểm toán nội bộ (báo cáo Ủy ban Kiểm toán); Ủy ban Kiểm toán thuộc HĐQT là cơ quan quản trị. Nhóm Kiểm định báo cáo cho CRO, không báo cáo cho Giám đốc Công nghệ.
+- Chính sách AI (bản phác thảo, xem `capstone/khung-ai/chinh-sach-ai.md`) và ba sử dụng bị cấm quan trọng nhất: không dùng GiongNoi suy luận cảm xúc tài xế từ giọng nói để ưu tiên phân cuốc; không dùng dân tộc, tôn giáo, quốc tịch hay biến thay thế trong SafeScore để thưởng hoặc kỷ luật; không dùng DriverFast chấm điểm ứng viên từ mạng xã hội hay danh bạ.
+- Sổ đăng ký AI (xem `capstone/khung-ai/so-dang-ky-ai.csv`): 7 hệ thống, gồm 4 hệ thống CAP_3 (A05, A08, A10, A11), 3 hệ thống CAP_2 (A01, A03, A06) và 0 hệ thống CAP_1. Phòng Rủi ro AI giữ sổ; cập nhật ngay khi có thay đổi và rà toàn bộ mỗi quý. Cả 4 hệ thống CAP_3 đang chạy, chưa được UB_AI phê duyệt, chờ KD (kiem_dinh_gan_nhat = CHUA); đây là điểm chưa đạt nguyên tắc An toàn và ổn định (kiểm định độc lập trước khi chạy) đang chờ xử lý. Kế hoạch kiểm định: A05 (hạn riêng 2027-03), A11, A08, A10, cả bốn xong trước 2027-06. Trong lúc chờ, A05 giữ tiền tối đa 48 giờ rồi hoàn tiền tự động, gửi lý do và kênh khiếu nại trong app; RR_AI theo dõi tỷ lệ báo nhầm hằng tháng và báo UB_AI, nếu vượt 10% (ngưỡng tạm) thì RR_AI được dừng giữ tiền tự động ngay, chuyển sang nhân viên duyệt trước khi giữ rồi báo UB_AI sau; đến hạn 2027-03 mà KD chưa xong thì cũng chuyển sang nhân viên duyệt trước. A06 đang giữ R2c, chờ hỏi lab coach xem chatbot có dùng AI của bên thứ ba không.
+- Quy trình tiếp nhận: CAP_3 do UB_AI phê duyệt sau khi KD ký báo cáo, thêm DPO nếu có dữ liệu cá nhân, cần bộ bằng chứng đầy đủ (hồ sơ, đánh giá tác động AI, datasheet, kiểm định, model card, giám sát, khiếu nại, phê duyệt của pháp chế); CAP_2 do RR_AI phê duyệt, thêm DPO nếu khớp R2a, cần hồ sơ và tự đánh giá; CAP_1 do chủ hệ thống phê duyệt.
+- Đánh giá tác động trước Checkpoint 2: A05 Phát hiện cuốc xe gian lận (tạm giữ tiền cuốc của tài xế); DPIA Ngày 6 viết cho FaceCheck và SafeScore, không viết cho A05; dùng lại được luồng GPS và hành trình, cơ sở pháp lý cho dữ liệu tài xế và biện pháp bảo vệ dữ liệu GPS vì A05 dùng chung nguồn dữ liệu với SafeScore; phải đánh giá thêm luồng thanh toán và giữ tiền vì DPIA chưa có luồng này; danh sách tác hại tới người được làm mới (xem `capstone/khung-ai/danh-gia-tac-dong.md`).
