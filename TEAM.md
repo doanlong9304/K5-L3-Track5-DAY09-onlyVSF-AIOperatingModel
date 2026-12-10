@@ -1,8 +1,8 @@
 # TEAM · Track 5 · Day 09
 
-- **Tên nhóm**
-- **Lớp**
-- **Nhóm đọc chéo sổ đăng ký AI của chúng tôi**
+- **Tên nhóm**: onlyVSF
+- **Lớp**:L3 - Track5
+- **Nhóm đọc chéo sổ đăng ký AI của chúng tôi**: Nhóm BaChiEm
 
 ## Thành viên
 
@@ -10,7 +10,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
+| 1 | doanlong9304 | Đoàn Gia Long | 2A202603443 | Mạch 1 (chu trình 1–3): `ngay-09/ba-tuyen.csv`, `cam-su-dung.md`, `hoi-dong.md`; mạch 4 (Lab 9 phần B kiểm toán): `ket-qua/kt1–kt4`, `ngay-09/lab-9-kiem-toan/tra-loi.md` |
 | 2 | | | | |
 
 ## Vai trong ba chu trình và Lab 9
@@ -19,10 +19,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Ba tuyến | | | |
-| Chu trình 2 · Chính sách và tiếp nhận | | | |
-| Chu trình 3 · Ủy ban quyết định | | | |
-| Lab 9 | | | |
+| Chu trình 1 · Ba tuyến | Long | Bảo | Tài |
+| Chu trình 2 · Chính sách và tiếp nhận | Tài | Long | Bảo |
+| Chu trình 3 · Ủy ban quyết định | Bảo | Tài | Long |
+| Lab 9 | Bảo | Tài | Long |
 
 ## INDIVIDUAL
 
@@ -32,3 +32,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm:
 - Điều học được:
+
+### @doanlong9304
+
+- Việc đã làm: Làm mạch 1 và mạch 4. Đặt 7 vai của CaseCo vào ba tuyến (`ngay-09/ba-tuyen.csv`), viết ba sử dụng bị cấm cho GiongNoi, SafeScore và DriverFast (`cam-su-dung.md`), và đóng vai Ủy ban ra quyết định TRA_LAI cho DriverFast v2 (`hoi-dong.md`), với hạn nộp lại 15/02/2027 và người chịu trách nhiệm cho từng bằng chứng. Ở phần B, chạy bốn script kiểm toán kt1–kt4, chép kết quả vào `tra-loi.md` và chỉ ra 9 đoạn governance theatre trong báo cáo thường niên.
+- Điều học được: học cách phân cấp AI theo tác động thực tế lên từng người. Chẳng hạn, gợi ý ca có thể ảnh hưởng đến thu nhập nếu tài xế nhận ca được ưu tiên phân cuốc. Tôi cũng học cách kiểm tra quản trị qua bằng chứng: ai kiểm định, ai có quyền chấp nhận rủi ro, ứng viên khiếu nại ở đâu và hệ thống đang chạy có khớp với sổ đăng ký không. Khi tỷ lệ duyệt lên 100% mà số câu hỏi mỗi hồ sơ giảm mạnh, tôi sẽ xem phản biện đã dẫn đến sửa mô hình hay chặn rủi ro nào.
