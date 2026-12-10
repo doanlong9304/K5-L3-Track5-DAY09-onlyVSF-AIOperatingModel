@@ -11,7 +11,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
 | 1 | doanlong9304 | Đoàn Gia Long | 2A202603443 | Mạch 1 (chu trình 1–3): `ngay-09/ba-tuyen.csv`, `cam-su-dung.md`, `hoi-dong.md`; mạch 4 (Lab 9 phần B kiểm toán): `ket-qua/kt1–kt4`, `ngay-09/lab-9-kiem-toan/tra-loi.md` |
-| 2 | | | | |
+| 2 | CapybaraSlayer96 | Đoàn Xuân Duy Bảo | 2A202603858 | Mạch 2 (Lab 9 phần A): `ngay-09/tiep-nhan.csv`, `danh-gia-tac-dong.md`, `lab-9.md`, `ket-qua/so-dang-ky-lab.md` |
 
 ## Vai trong ba chu trình và Lab 9
 
@@ -37,3 +37,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: Làm mạch 1 và mạch 4. Đặt 7 vai của CaseCo vào ba tuyến (`ngay-09/ba-tuyen.csv`), viết ba sử dụng bị cấm cho GiongNoi, SafeScore và DriverFast (`cam-su-dung.md`), và đóng vai Ủy ban ra quyết định TRA_LAI cho DriverFast v2 (`hoi-dong.md`), với hạn nộp lại 15/02/2027 và người chịu trách nhiệm cho từng bằng chứng. Ở phần B, chạy bốn script kiểm toán kt1–kt4, chép kết quả vào `tra-loi.md` và chỉ ra 9 đoạn governance theatre trong báo cáo thường niên.
 - Điều học được: học cách phân cấp AI theo tác động thực tế lên từng người. Chẳng hạn, gợi ý ca có thể ảnh hưởng đến thu nhập nếu tài xế nhận ca được ưu tiên phân cuốc. Tôi cũng học cách kiểm tra quản trị qua bằng chứng: ai kiểm định, ai có quyền chấp nhận rủi ro, ứng viên khiếu nại ở đâu và hệ thống đang chạy có khớp với sổ đăng ký không. Khi tỷ lệ duyệt lên 100% mà số câu hỏi mỗi hồ sơ giảm mạnh, tôi sẽ xem phản biện đã dẫn đến sửa mô hình hay chặn rủi ro nào.
+
+### @CapybaraSlayer96
+
+- Việc đã làm: Phụ trách mạch 2, dùng Claude Code để nháp và chạy script kiểm. Tiếp nhận T1–T4 (`ngay-09/tiep-nhan.csv`): BonusFit `CAP_3`, TomTat `CAP_2`, SacDien `CAP_1`, GiongNoi bị từ chối theo CM1. Đánh giá tác động BonusFit với 5 tác hại và biện pháp đi kèm (`danh-gia-tac-dong.md`), đề xuất chấp nhận có điều kiện; ghi chép Lab 9 (`lab-9.md`).
+- Điều học được: DPIA cho biết dữ liệu được xử lý thế nào, nhưng không cho biết ai bị trả ít hơn cho cùng số chuyến. Với BonusFit, câu hỏi đó và nguy cơ lái quá giờ chỉ hiện ra khi đánh giá tác động tới con người.
